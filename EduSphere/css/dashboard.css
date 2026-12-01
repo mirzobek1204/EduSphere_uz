@@ -1,0 +1,453 @@
+/* Dashboard Styles — Aligned with Visual Reference */
+.dashboard-greeting-row {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 22px;
+  flex-wrap: wrap;
+}
+
+.greeting-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.65rem, 2.3vw, 2rem);
+  font-weight: 700;
+  color: var(--text-main);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.greeting-subtitle {
+  font-size: 0.98rem;
+  color: var(--text-secondary);
+  margin-top: 4px;
+}
+
+.date-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 16px;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--text-main);
+  box-shadow: var(--shadow-xs);
+  white-space: nowrap;
+}
+
+/* 4 Semantic Stat Cards */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+  margin-bottom: 20px;
+}
+
+.stat-card {
+  position: relative;
+  border-radius: var(--radius-lg);
+  padding: 20px 20px 18px;
+  border: 1px solid var(--border-color);
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  overflow: hidden;
+  box-shadow: var(--shadow-xs);
+  transition: transform var(--duration-fast) var(--ease-out), box-shadow var(--duration-fast);
+}
+
+.stat-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-sm);
+}
+
+.stat-card--blue {
+  background: linear-gradient(135deg, #E8F4FE 0%, #F5FAFF 100%);
+  border-color: #D6EBFA;
+}
+
+.stat-card--purple {
+  background: linear-gradient(135deg, #F3EAFF 0%, #FAF5FF 100%);
+  border-color: #E7D6FC;
+}
+
+.stat-card--green {
+  background: linear-gradient(135deg, #E7F7EE 0%, #F4FBF7 100%);
+  border-color: #CEEEDB;
+}
+
+.stat-card--orange {
+  background: linear-gradient(135deg, #FFF1E4 0%, #FFF8F1 100%);
+  border-color: #FDE0C6;
+}
+
+.stat-card-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.stat-card--blue .stat-card-icon { color: var(--tutor-primary); }
+.stat-card--purple .stat-card-icon { color: var(--skillswap-primary); }
+.stat-card--green .stat-card-icon { color: var(--learning-primary); }
+.stat-card--orange .stat-card-icon { color: var(--activity-primary); }
+
+.stat-card-body {
+  position: relative;
+  z-index: 2;
+  min-width: 0;
+}
+
+.stat-card-value {
+  font-family: var(--font-display);
+  font-size: 1.85rem;
+  font-weight: 700;
+  color: var(--text-main);
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+}
+
+.stat-card-label {
+  font-size: 0.86rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  margin-top: 4px;
+}
+
+.stat-card-delta {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  margin-top: 8px;
+  font-variant-numeric: tabular-nums;
+}
+
+.stat-card--blue .stat-card-delta { color: var(--learning-primary); }
+.stat-card--purple .stat-card-delta { color: var(--learning-primary); }
+.stat-card--green .stat-card-delta { color: var(--learning-primary); }
+.stat-card--orange .stat-card-delta { color: var(--activity-primary); }
+
+.stat-card-wave {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 112px;
+  height: 44px;
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* Row 2: Weekly Progress + AI Tutor Banner */
+.dash-mid-grid {
+  display: grid;
+  grid-template-columns: 1.38fr 1fr;
+  gap: 18px;
+  margin-bottom: 20px;
+}
+
+.weekly-chart-body {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  padding-top: 6px;
+}
+
+.donut-wrap {
+  position: relative;
+  width: 132px;
+  height: 132px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.donut-center-label {
+  position: absolute;
+  font-family: var(--font-display);
+  font-size: 1.65rem;
+  font-weight: 700;
+  color: var(--text-main);
+  font-variant-numeric: tabular-nums;
+}
+
+.bars-wrap {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.bars-grid {
+  height: 124px;
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 12px;
+  align-items: end;
+  padding: 8px 6px 0;
+  border-bottom: 1px solid var(--border-color);
+  background-image: linear-gradient(to top, rgba(226, 232, 240, 0.5) 1px, transparent 1px);
+  background-size: 100% 34px;
+}
+
+.bar-col {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  position: relative;
+}
+
+.bar-pill {
+  width: 22px;
+  max-width: 100%;
+  border-radius: 6px 6px 2px 2px;
+  background: linear-gradient(180deg, #22B8A6 0%, #0F766E 100%);
+  transition: transform var(--duration-fast), filter var(--duration-fast);
+  cursor: pointer;
+}
+
+.bar-pill:hover {
+  filter: brightness(1.08);
+  transform: translateY(-2px);
+}
+
+.bars-labels {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 12px;
+  padding: 8px 6px 0;
+  text-align: center;
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+
+/* AI Tutor Shortcut Card */
+.ai-shortcut-card {
+  position: relative;
+  background: linear-gradient(135deg, #F0F9FA 0%, #E0F2F7 100%);
+  border: 1px solid #CCE8EE;
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  overflow: hidden;
+  box-shadow: var(--shadow-xs);
+}
+
+.ai-shortcut-content {
+  position: relative;
+  z-index: 2;
+  max-width: 240px;
+}
+
+.ai-shortcut-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.ai-shortcut-badge {
+  width: 34px;
+  height: 34px;
+  border-radius: var(--radius-full);
+  background-color: #CBEAF6;
+  color: var(--tutor-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.ai-shortcut-title {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--text-main);
+  line-height: 1.25;
+}
+
+.ai-shortcut-desc {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+  margin-bottom: 18px;
+}
+
+.ai-shortcut-mascot {
+  width: 158px;
+  height: 158px;
+  object-fit: cover;
+  border-radius: var(--radius-lg);
+  flex-shrink: 0;
+  mix-blend-mode: multiply;
+}
+
+/* Row 3: Recommended Study Partners + Upcoming Sessions */
+.dash-bottom-grid {
+  display: grid;
+  grid-template-columns: 1.55fr 1fr;
+  gap: 18px;
+  margin-bottom: 20px;
+}
+
+.partners-mini-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.partner-mini-card {
+  background-color: #FAFBFD;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  transition: border-color var(--duration-fast), box-shadow var(--duration-fast);
+}
+
+.partner-mini-card:hover {
+  border-color: #CBD5E1;
+  box-shadow: var(--shadow-sm);
+}
+
+.partner-mini-top {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+
+.partner-mini-name {
+  font-family: var(--font-display);
+  font-size: 0.94rem;
+  font-weight: 700;
+  color: var(--text-main);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.partner-mini-major {
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.partner-mini-match {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--learning-primary);
+  margin-top: 2px;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Upcoming Sessions */
+.sessions-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.session-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 12px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-subtle);
+  background-color: #FAFBFD;
+  transition: background-color var(--duration-fast);
+}
+
+.session-row:hover {
+  background-color: #F4F7FA;
+}
+
+.session-row-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.session-icon-box {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.session-icon-box--purple { background-color: var(--skillswap-bg); color: var(--skillswap-primary); }
+.session-icon-box--blue { background-color: var(--tutor-bg); color: var(--tutor-primary); }
+.session-icon-box--green { background-color: var(--learning-bg); color: var(--learning-primary); }
+
+.session-title {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text-main);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.session-time {
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+}
+
+/* Below-the-fold Dashboard Summary (Active Goals + Recent Activity) */
+.dash-extra-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.goal-summary-row {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.goal-summary-row:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.activity-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.activity-item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}

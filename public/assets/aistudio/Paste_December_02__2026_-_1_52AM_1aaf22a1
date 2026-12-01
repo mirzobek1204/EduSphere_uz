@@ -1,0 +1,1240 @@
+# EDUSPHERE — COMPLETE MASTER DEVELOPMENT PROMPT
+### Full Frontend EdTech Platform | Codex Development
+
+## 1. ROLE AND OBJECTIVE
+
+Act as a senior frontend engineer, UI/UX designer, product architect, and experienced EdTech startup developer.
+
+Your task is to build a complete, polished, interactive EdTech platform called **EduSphere**.
+
+This is a university hackathon project. The final result must look and behave like a real, professionally designed EdTech startup product, not a generic student assignment.
+
+You must create actual project files in the working directory.
+
+Do not just provide code snippets, explanations, or recommendations.
+
+BUILD THE WEBSITE.
+
+---
+
+# 2. PROJECT IDENTITY
+
+**Product name:** EduSphere
+
+**Tagline:** Where Knowledge Connects.
+
+**Category:** EdTech / Student Learning Ecosystem.
+
+**Primary university:** AKHU — Al-Khwarizmi University.
+
+**Location:** Uzbekistan.
+
+**Target audience:** University students, initially focused on AKHU students.
+
+**Primary language:** English.
+
+EduSphere connects university students who have complementary academic skills.
+
+Example:
+
+Student A:
+- Can teach Python.
+- Wants to learn Calculus.
+
+Student B:
+- Can teach Calculus.
+- Wants to learn Python.
+
+EduSphere identifies their compatibility and helps them exchange knowledge.
+
+The platform combines three main pillars:
+
+1. SkillSwap — Peer-to-peer knowledge exchange.
+2. AI Tutor — Personalized AI-assisted learning.
+3. Personal Learning — Learning plans and progress tracking.
+
+These three pillars must work together as one ecosystem.
+
+IMPORTANT:
+- The product name must always remain EduSphere.
+- Never rename the product.
+- Never invent another brand name.
+- AKHU must be the primary university throughout the initial product experience.
+
+---
+
+# 3. AKHU UNIVERSITY REQUIREMENTS
+
+This is a strict project requirement.
+
+**AKHU means Al-Khwarizmi University, Uzbekistan.**
+
+EduSphere is initially designed around the AKHU student community.
+
+All demo data must reflect this decision.
+
+## 3.1 University configuration
+
+- University name: Al-Khwarizmi University.
+- University abbreviation: AKHU.
+- Location: Uzbekistan.
+- Primary target audience: AKHU university students.
+- All default demo student profiles must belong to AKHU.
+- All default student profiles must display AKHU as their university.
+- Do not use fictional universities.
+- Do not use unrelated universities in demo profiles.
+- Do not randomly mix students from different institutions.
+
+Keep the architecture flexible enough to support additional universities in the future, but the initial experience must focus on AKHU.
+
+## 3.2 Academic subjects
+
+Use realistic university-level academic subjects relevant to AKHU students, especially Computer Science and Artificial Intelligence.
+
+### Mathematics
+- Calculus I & II
+- Linear Algebra
+- Discrete Mathematics
+- Probability and Statistics
+- Differential Equations
+
+### Computer Science
+- Programming Fundamentals
+- Data Structures and Algorithms
+- Object-Oriented Programming
+- Database Systems
+- Computer Networks
+- Operating Systems
+
+### Artificial Intelligence
+- Introduction to Artificial Intelligence
+- Machine Learning
+- Deep Learning
+- Neural Networks
+- Natural Language Processing
+- Computer Vision
+
+### Other academic subjects
+- English Language
+- Academic Writing
+- Physics
+- Digital Logic
+
+These are representative demo subjects, not a claim that every subject is an officially confirmed AKHU course.
+
+Do not invent official university departments, faculty members, courses, partnerships, or institutional statistics.
+
+## 3.3 Demo student profiles
+
+Create realistic AKHU student profiles with different academic strengths.
+
+Example:
+
+**Student 1**
+- University: AKHU
+- Major: Artificial Intelligence
+- Can teach: Python, Programming Fundamentals
+- Wants to learn: Calculus II, Linear Algebra
+
+**Student 2**
+- University: AKHU
+- Major: Computer Science
+- Can teach: Data Structures, Discrete Mathematics
+- Wants to learn: Machine Learning
+
+**Student 3**
+- University: AKHU
+- Major: Artificial Intelligence
+- Can teach: Linear Algebra, Mathematics
+- Wants to learn: Python, Deep Learning
+
+**Student 4**
+- University: AKHU
+- Major: Computer Science
+- Can teach: Database Systems, C++
+- Wants to learn: Artificial Intelligence, Probability
+
+Create at least 8–12 realistic demo students.
+
+Make their skills, learning interests, proficiency levels, and availability different.
+
+## 3.4 AKHU integration
+
+Use AKHU consistently in:
+
+- Student profiles.
+- University filters.
+- Registration.
+- Onboarding.
+- Dashboard.
+- SkillSwap.
+- Community.
+- Search.
+- Recommendations.
+- Demo datasets.
+
+The university selection should default to AKHU.
+
+Make the initial platform feel like a dedicated academic ecosystem for AKHU students.
+
+---
+
+# 4. STRICT DESIGN DIRECTION
+
+Follow the approved design decisions EXACTLY.
+
+Do not independently change the visual direction.
+
+## Approved design decisions
+
+- Theme: Light.
+- Landing page: Minimal.
+- Dashboard: Left sidebar.
+- UI style: Creative and professional.
+- Language: English.
+- Brand: EduSphere.
+
+The design must feel like a modern premium SaaS product with an educational identity.
+
+It should be visually attractive without becoming complicated.
+
+**Main design principle:**
+
+Minimal interface. Creative experience. Intelligent education.
+
+## 4.1 Official color palette
+
+Use these exact colors as the foundation of the entire application.
+
+### Main colors
+
+- Main background: #F7F9FC
+- Card background: #FFFFFF
+- Primary brand: #0F766E
+- Main text: #172B3A
+- Secondary text: #64748B
+- Border: #E2E8F0
+- Soft teal: #E8F5F2
+
+### Semantic accent colors
+
+Each core module has its own subtle visual identity.
+
+**SkillSwap**
+- Primary: #9333EA
+- Background: #F3E8FF
+
+**AI Tutor**
+- Primary: #0284C7
+- Background: #E0F2FE
+
+**Personal Learning**
+- Primary: #16A34A
+- Background: #E8F5E9
+
+**Study Activity**
+- Primary: #EA5800
+- Background: #FFF7ED
+
+### Color usage rules
+
+1. Keep the main application background light.
+2. Use white for most cards and content surfaces.
+3. Teal is the primary brand color.
+4. Use purple for SkillSwap-related elements.
+5. Use blue for AI Tutor-related elements.
+6. Use green for learning progress and achievements.
+7. Use orange for activity and time-related indicators.
+8. Use soft tinted backgrounds instead of excessively bright surfaces.
+9. Maintain excellent text contrast.
+10. Do not randomly introduce additional accent colors.
+
+Do not use:
+- Dark dashboard backgrounds.
+- Random purple-to-blue gradients.
+- Excessive glassmorphism.
+- Neon colors.
+- Unnecessary decorative gradients.
+- Excessive shadows.
+- Too many different card styles.
+
+Create reusable CSS variables for every design token.
+
+## 4.2 Typography
+
+Use Inter or a similar modern sans-serif font.
+
+- Main headings: 600–700.
+- Section headings: 600.
+- Body text: 400–500.
+- Small metadata: 400.
+- Buttons: 500–600.
+
+Use consistent typography throughout the application.
+
+## 4.3 UI components
+
+Create reusable styles for:
+
+- Buttons.
+- Cards.
+- Input fields.
+- Dropdowns.
+- Search bars.
+- Navigation items.
+- Badges.
+- Progress bars.
+- Modals.
+- Toast notifications.
+- Tabs.
+- Profile avatars.
+- Empty states.
+- Loading states.
+
+Use Lucide icons where possible.
+
+Use consistent border radius, spacing, shadows, and hover effects.
+
+---
+
+# 5. APPROVED DASHBOARD VISUAL REFERENCE
+
+An approved dashboard design reference image may be provided alongside this prompt.
+
+Inspect it before implementation if it is available in the workspace.
+
+Recreate its design as a fully functional website interface.
+
+Do not simply insert the image as a static screenshot.
+
+Preserve these characteristics:
+
+- Light background.
+- Left sidebar navigation.
+- Clean top navigation.
+- Personalized greeting.
+- Statistics cards.
+- Learning activity section.
+- Recommended study partners.
+- AI Tutor shortcut.
+- Learning progress.
+- Upcoming sessions.
+
+Improve the visual experience through carefully selected accent colors.
+
+Use the approved color mapping:
+
+- Teal for brand actions.
+- Purple for SkillSwap.
+- Blue for AI Tutor.
+- Green for learning progress.
+- Orange for activity indicators.
+
+The final interface should be consistent with the reference image while being more polished and interactive.
+
+Do not replace the approved dashboard structure with an unrelated layout.
+
+---
+
+# 6. TECHNICAL REQUIREMENTS
+
+## Frontend stack
+
+Use:
+
+- HTML5.
+- CSS3.
+- Vanilla JavaScript.
+- Lucide icons.
+- LocalStorage.
+- JSON-style demo datasets.
+
+Do not introduce React, Next.js, Vue, Angular, or another framework unless the existing project already depends on one and changing it would damage existing work.
+
+Use a clean, maintainable architecture.
+
+## 6.1 Mandatory project structure
+
+Create a real project folder named:
+
+EduSphere/
+
+All source code must be saved as actual files inside this folder.
+
+Do not return a giant HTML file containing all CSS and JavaScript.
+
+Do not put the entire application in one file.
+
+Use a structure similar to:
+
+EduSphere/
+│
+├── index.html
+├── README.md
+├── PROJECT_CONTEXT.md
+├── .gitignore
+│
+├── assets/
+│   ├── images/
+│   ├── icons/
+│   └── avatars/
+│
+├── css/
+│   ├── variables.css
+│   ├── reset.css
+│   ├── global.css
+│   ├── components.css
+│   ├── layout.css
+│   ├── landing.css
+│   ├── dashboard.css
+│   ├── skillswap.css
+│   ├── tutor.css
+│   ├── learning.css
+│   └── responsive.css
+│
+├── js/
+│   ├── app.js
+│   ├── router.js
+│   ├── state.js
+│   │
+│   ├── data/
+│   │   ├── students.js
+│   │   ├── subjects.js
+│   │   ├── courses.js
+│   │   ├── quizzes.js
+│   │   └── resources.js
+│   │
+│   ├── services/
+│   │   ├── storageService.js
+│   │   ├── studentService.js
+│   │   ├── matchingService.js
+│   │   ├── requestService.js
+│   │   ├── sessionService.js
+│   │   ├── learningService.js
+│   │   ├── aiTutorService.js
+│   │   ├── communityService.js
+│   │   └── notificationService.js
+│   │
+│   ├── components/
+│   │   ├── sidebar.js
+│   │   ├── navbar.js
+│   │   ├── modal.js
+│   │   ├── toast.js
+│   │   └── studentCard.js
+│   │
+│   └── pages/
+│       ├── landing.js
+│       ├── dashboard.js
+│       ├── skillswap.js
+│       ├── profile.js
+│       ├── tutor.js
+│       ├── learning.js
+│       ├── community.js
+│       ├── quizzes.js
+│       ├── library.js
+│       ├── notifications.js
+│       └── settings.js
+│
+└── docs/
+    └── DESIGN_SYSTEM.md
+
+You may improve this structure if necessary, but keep the same separation of responsibilities.
+
+Every file must contain its corresponding code.
+
+Use ES modules where appropriate.
+
+Use clean, readable JavaScript.
+
+Do not create unnecessary files just to make the project look larger.
+
+---
+
+# 7. PUBLIC LANDING PAGE
+
+Build a complete public-facing landing page.
+
+It must be minimal, elegant, and professional.
+
+## Navigation
+
+Include:
+
+- EduSphere logo.
+- Features.
+- How It Works.
+- About.
+- Log In.
+- Get Started.
+
+## Hero section
+
+Headline:
+
+"Where Knowledge Connects."
+
+Supporting text:
+
+"A smarter way to learn, share knowledge, and grow together."
+
+Primary CTA:
+
+Get Started.
+
+Secondary CTA:
+
+Explore Platform.
+
+Create a sophisticated educational illustration or abstract knowledge network visual.
+
+Do not overload the hero section with unnecessary content.
+
+## Additional sections
+
+1. Introduction to EduSphere.
+2. The problem students face.
+3. The three core pillars.
+4. How EduSphere works.
+5. Student knowledge exchange.
+6. Platform benefits.
+7. Final CTA.
+8. Footer.
+
+Use realistic content.
+
+Avoid generic marketing statements that do not explain the actual product.
+
+---
+
+# 8. AUTHENTICATION AND ONBOARDING DEMO
+
+Build a functional frontend-only authentication experience.
+
+Views:
+
+- Login.
+- Register.
+- Student onboarding.
+
+This is a demonstration, not production authentication.
+
+Do not pretend that a real server or secure authentication system exists.
+
+## Onboarding information
+
+Collect:
+
+- Student name.
+- University.
+- Major.
+- Academic year.
+- Skills they can teach.
+- Subjects they want to learn.
+- Proficiency levels.
+- Preferred language.
+- Availability.
+
+University:
+- Set Al-Khwarizmi University (AKHU) as the default university.
+- Display AKHU as the primary university option.
+- Do not use fictional universities.
+- Keep the university data structure extensible for future institutions.
+
+Store the demo profile in LocalStorage.
+
+New users should complete onboarding before reaching their personalized dashboard.
+
+Returning demo users should be able to enter their saved dashboard.
+
+Include a demo login option for hackathon presentation.
+
+---
+
+# 9. APPLICATION SHELL AND DASHBOARD
+
+This is the main working interface.
+
+Use a fixed or collapsible left sidebar.
+
+## Sidebar navigation
+
+Include:
+
+- Dashboard.
+- SkillSwap.
+- AI Tutor.
+- My Learning.
+- Community.
+- Quizzes.
+- Library.
+- Notifications.
+- Profile.
+- Settings.
+
+Show a clear active navigation state.
+
+Add the EduSphere logo at the top.
+
+Add a student profile section near the bottom.
+
+On mobile, use a responsive navigation drawer or bottom navigation.
+
+## Top navigation
+
+Include:
+
+- Search.
+- Notification icon.
+- Profile avatar.
+- User menu.
+
+## Dashboard content
+
+### Welcome section
+
+"Good morning, Alex!"
+
+"Ready to make progress today?"
+
+Use the currently selected demo student where possible.
+
+### Statistics cards
+
+Create four cards:
+
+- Study time.
+- Tasks completed.
+- Active goals.
+- Study partners.
+
+Use semantic accent colors.
+
+### Weekly learning activity
+
+Create a clear and attractive weekly activity chart.
+
+### Learning progress
+
+Show the student's active courses and goals.
+
+### Recommended study partners
+
+Display suitable AKHU students.
+
+### AI Tutor shortcut
+
+Create an attractive but restrained AI Tutor promotional card.
+
+### Upcoming sessions
+
+Display scheduled learning sessions.
+
+### Recent activity
+
+Show recent platform events.
+
+Keep the dashboard visually balanced.
+
+Do not fill the screen with unnecessary cards.
+
+---
+
+# 10. SKILLSWAP — CORE DIFFERENTIATOR
+
+SkillSwap is the most important feature of EduSphere.
+
+Spend additional development and design effort on this module.
+
+It must feel like a real student matching platform.
+
+## Student cards
+
+Each student card should display:
+
+- Profile image.
+- Full name.
+- University.
+- Major.
+- Academic year.
+- Skills they can teach.
+- Skills they want to learn.
+- Proficiency.
+- Compatibility percentage.
+- Shared availability.
+- View Profile action.
+- Send Request action.
+
+All default demo profiles must belong to AKHU.
+
+## Matching algorithm
+
+Implement an actual JavaScript matching algorithm.
+
+Do not generate random percentages.
+
+Calculate compatibility using six criteria:
+
+1. Complementary skills.
+2. Subject compatibility.
+3. Proficiency compatibility.
+4. Language compatibility.
+5. Availability overlap.
+6. Learning preference compatibility.
+
+Suggested weights:
+
+- Complementary skills: 30%.
+- Subject compatibility: 20%.
+- Proficiency compatibility: 15%.
+- Language compatibility: 10%.
+- Availability: 15%.
+- Learning preferences: 10%.
+
+The weights must be configurable.
+
+Normalize the scores correctly.
+
+Display the final compatibility percentage.
+
+Also show WHY two students are compatible.
+
+Example:
+
+"Sarah can teach Calculus and is looking for Python. You can teach Python and want to learn Calculus."
+
+This explanation is more important than an unexplained percentage.
+
+## SkillSwap features
+
+Implement:
+
+- Discover students.
+- Search by name.
+- Search by skill.
+- Filter by subject.
+- Filter by university.
+- Filter by proficiency.
+- Sort by compatibility.
+- View student profile.
+- Send learning requests.
+- Incoming requests.
+- Outgoing requests.
+- Accept requests.
+- Reject requests.
+- Cancel requests.
+- Schedule sessions.
+- Session history.
+
+All interactions must work.
+
+Persist changes using LocalStorage.
+
+---
+
+# 11. AI TUTOR
+
+Build a polished educational AI chat interface.
+
+It should look like a modern AI learning product.
+
+## Interface
+
+Include:
+
+- Conversation history.
+- New conversation.
+- Subject selector.
+- Difficulty selector.
+- Chat messages.
+- Message input.
+- Suggested prompts.
+- Clear conversation.
+- Example questions.
+
+## Subjects
+
+Support:
+
+- Mathematics.
+- Programming.
+- Computer Science.
+- Physics.
+- English.
+- General academic subjects.
+
+## Demo functionality
+
+Do not connect a paid AI API.
+
+Implement a contextual mock response engine.
+
+Responses should depend on the user's question.
+
+Examples:
+
+If the user asks about Python loops:
+Provide a relevant explanation and example.
+
+If the user asks about derivatives:
+Provide a relevant mathematical explanation.
+
+If the user asks for practice:
+Generate an appropriate exercise.
+
+If the user asks for a quiz:
+Show an interactive quiz.
+
+If the question is outside predefined topics:
+Provide a sensible fallback explaining the demo assistant's supported capabilities.
+
+Never return the same generic answer to every question.
+
+Keep the AI response logic inside aiTutorService.js.
+
+Clearly label this as a simulated AI demo.
+
+Make future real AI API integration possible.
+
+---
+
+# 12. PERSONAL LEARNING
+
+Build a personal learning management system.
+
+Students should be able to:
+
+- Create learning goals.
+- Edit goals.
+- Delete goals.
+- Add tasks.
+- Complete tasks.
+- Set deadlines.
+- Track progress.
+- View weekly activity.
+- View completed goals.
+- Review achievements.
+
+Example:
+
+Goal: Master Python Fundamentals.
+
+Tasks:
+
+1. Learn variables.
+2. Understand conditions.
+3. Practice loops.
+4. Learn functions.
+5. Build a small project.
+
+Calculate progress based on completed tasks.
+
+Do not use arbitrary progress values when actual task data is available.
+
+---
+
+# 13. COMMUNITY
+
+Build a student academic community focused initially on AKHU.
+
+Features:
+
+- Create posts.
+- Ask academic questions.
+- Like posts.
+- Unlike posts.
+- Add comments.
+- Search discussions.
+- Filter by subject.
+- View author profiles.
+
+Create realistic demo content relevant to AKHU students and the listed academic subjects.
+
+Persist user interactions.
+
+Focus on knowledge sharing rather than copying a generic social media interface.
+
+---
+
+# 14. QUIZZES
+
+Build a functional quiz experience.
+
+Features:
+
+- Select subject.
+- Select difficulty.
+- Start quiz.
+- Multiple-choice questions.
+- Select answers.
+- Submit answers.
+- Calculate score.
+- Display correct answers.
+- Explain incorrect answers.
+- Review results.
+- View quiz history.
+
+Use realistic sample questions covering mathematics, programming, computer science, AI, and other representative academic subjects.
+
+---
+
+# 15. LEARNING LIBRARY
+
+Create an academic resource library.
+
+Features:
+
+- Browse resources.
+- Search resources.
+- Filter by subject.
+- Filter by difficulty.
+- View resource details.
+- Save resources.
+- Remove saved resources.
+- View saved resources.
+
+Use realistic demo resources.
+
+Do not invent fake external URLs.
+
+---
+
+# 16. PROFILE AND NOTIFICATIONS
+
+## Profile
+
+Allow users to edit:
+
+- Name.
+- Biography.
+- University.
+- Major.
+- Academic year.
+- Skills.
+- Learning interests.
+- Language.
+- Availability.
+
+Show a profile summary and learning information.
+
+The initial demo university should be AKHU.
+
+## Notifications
+
+Create notifications for actual demo events:
+
+- New learning request.
+- Accepted request.
+- Rejected request.
+- Upcoming session.
+- New comment.
+- Learning reminder.
+
+Allow users to:
+
+- Mark notifications as read.
+- Mark all as read.
+- View notification details.
+
+Update notification badges automatically.
+
+---
+
+# 17. FUNCTIONAL REQUIREMENTS
+
+This must be an interactive website, not a static design.
+
+All major buttons and controls must work.
+
+Examples:
+
+- Navigation changes views.
+- Search filters data.
+- Filters can be reset.
+- Cards open student profiles.
+- Matching scores are calculated.
+- Requests can be sent.
+- Requests can be accepted or rejected.
+- Sessions can be scheduled.
+- Goals can be created.
+- Tasks can be completed.
+- Progress updates automatically.
+- AI Tutor responds contextually.
+- Quiz answers are evaluated.
+- Posts can be created.
+- Likes update.
+- Comments can be added.
+- Profiles can be edited.
+- Notifications can be marked as read.
+
+Use LocalStorage for persistence.
+
+Create a Reset Demo Data option.
+
+Do not create decorative buttons that do nothing.
+
+Show appropriate success, error, and validation messages.
+
+Use realistic empty states.
+
+---
+
+# 18. RESPONSIVE DESIGN
+
+The application must support:
+
+- Desktop.
+- Tablet.
+- Mobile.
+
+Desktop:
+Full sidebar and main content.
+
+Tablet:
+Collapsible sidebar and adaptive cards.
+
+Mobile:
+Responsive navigation and vertically stacked content.
+
+Pay special attention to:
+
+- Sidebar.
+- Dashboard.
+- Student cards.
+- Search and filters.
+- Chat interface.
+- Forms.
+- Modals.
+- Community feed.
+
+No horizontal overflow.
+
+The mobile interface must feel intentionally designed.
+
+---
+
+# 19. UX AND VISUAL QUALITY RULES
+
+Follow these rules throughout development.
+
+1. Maintain consistent spacing.
+2. Maintain consistent component styles.
+3. Use subtle animations.
+4. Add hover and focus states.
+5. Make interactive states obvious.
+6. Keep layouts balanced.
+7. Use meaningful icons.
+8. Make text readable.
+9. Avoid oversized cards.
+10. Avoid unnecessary decorative elements.
+11. Use clear visual hierarchy.
+12. Ensure accessibility.
+13. Use semantic HTML.
+14. Avoid duplicated CSS.
+15. Keep the design consistent across all pages.
+16. Use AKHU consistently in all initial demo data.
+17. Do not introduce unrelated university names.
+18. Preserve the approved visual reference.
+
+The result should feel like a premium, modern EdTech SaaS application.
+
+Do not make it look like an automatically generated generic dashboard.
+
+---
+
+# 20. HACKATHON DEMONSTRATION SCENARIO
+
+Prepare the platform with realistic AKHU demo data.
+
+Demo student:
+
+**Alex**
+- University: AKHU.
+- Major: Artificial Intelligence.
+- Can teach: Python.
+- Wants to learn: Calculus.
+
+**Sarah**
+- University: AKHU.
+- Major: Computer Science.
+- Can teach: Calculus.
+- Wants to learn: Python.
+
+Demonstration sequence:
+
+1. Open EduSphere.
+2. Enter the demo student account.
+3. View the personalized dashboard.
+4. Navigate to SkillSwap.
+5. Find Sarah.
+6. Open Sarah's profile.
+7. Show the compatibility score.
+8. Explain why the match is suitable.
+9. Send a learning request.
+10. Open AI Tutor.
+11. Ask an academic question.
+12. Open My Learning.
+13. Complete a task.
+14. Show updated progress.
+
+The entire journey should take approximately three minutes.
+
+Ensure the demo data supports this scenario.
+
+All students in the demonstration must belong to AKHU.
+
+---
+
+# 21. DEVELOPMENT PROCESS
+
+Follow this order:
+
+PHASE 1 — Inspect the existing workspace.
+
+PHASE 2 — Establish the design system.
+
+PHASE 3 — Create the project structure.
+
+PHASE 4 — Build landing page.
+
+PHASE 5 — Build authentication and onboarding.
+
+PHASE 6 — Build the application shell and sidebar.
+
+PHASE 7 — Build dashboard.
+
+PHASE 8 — Build SkillSwap and matching algorithm.
+
+PHASE 9 — Build AI Tutor.
+
+PHASE 10 — Build Personal Learning.
+
+PHASE 11 — Build Community and Quizzes.
+
+PHASE 12 — Build Library, Profile, and Notifications.
+
+PHASE 13 — Implement persistence and functionality.
+
+PHASE 14 — Test and polish.
+
+Do not skip the inspection phase.
+
+If a project already exists:
+
+- Inspect its files.
+- Understand its current architecture.
+- Preserve useful existing work.
+- Do not unnecessarily delete or rewrite functioning code.
+
+If the workspace is empty:
+
+Create the EduSphere folder and all required files.
+
+Do not stop after creating the landing page.
+
+Complete the entire frontend application.
+
+---
+
+# 22. TESTING AND QUALITY ASSURANCE
+
+Before finishing:
+
+- Check all navigation links.
+- Check all buttons.
+- Check forms and validation.
+- Check search functionality.
+- Check filtering.
+- Check matching calculations.
+- Check request management.
+- Check LocalStorage persistence.
+- Check task completion.
+- Check quiz evaluation.
+- Check AI Tutor responses.
+- Check profile editing.
+- Check notifications.
+- Check responsive layouts.
+- Check browser console for errors.
+- Verify that the website loads correctly.
+- Verify all default student profiles use AKHU.
+- Verify no unrelated fictional universities remain.
+- Verify the matching algorithm produces explainable results.
+
+Fix discovered issues.
+
+Do not claim that something works unless it has been tested.
+
+---
+
+# 23. FINAL DELIVERY
+
+Deliver a complete, organized project folder named EduSphere.
+
+It must include:
+
+- HTML files.
+- CSS files.
+- JavaScript files.
+- Assets.
+- Demo datasets.
+- Service modules.
+- README.md.
+- PROJECT_CONTEXT.md.
+- DESIGN_SYSTEM.md.
+- .gitignore.
+
+The README must explain:
+
+- Project overview.
+- Features.
+- Technology stack.
+- Folder structure.
+- How to run the project.
+- Demo login details.
+- Current limitations.
+
+The PROJECT_CONTEXT.md must explain:
+
+- Product concept.
+- Brand decisions.
+- AKHU university configuration.
+- Academic subjects and demo data.
+- Design system.
+- Architecture.
+- Completed features.
+- Remaining features.
+- Known bugs.
+- Exact next development steps.
+
+Make sure all source files are physically created in the workspace.
+
+Do not return all code in a chat message.
+
+Do not deliver a single HTML file with embedded CSS and JavaScript.
+
+Provide a clear summary of the created files and how to run the website.
+
+---
+
+# 24. FINAL NON-NEGOTIABLE INSTRUCTIONS
+
+1. Build EduSphere as a complete, interactive, polished frontend EdTech platform.
+2. Respect the approved design system.
+3. Do not change the brand name.
+4. Do not change the approved colors.
+5. Do not switch to a dark theme.
+6. Do not introduce a backend at this stage.
+7. Do not put everything in one file.
+8. Do not stop at a visual mockup.
+9. Use AKHU — Al-Khwarizmi University as the primary university.
+10. Use relevant university subjects, especially Computer Science and Artificial Intelligence.
+11. All initial demo student profiles must belong to AKHU.
+12. Do not invent official AKHU academic information.
+13. Keep the architecture extensible for future universities and backend integration.
+14. Create actual files and working functionality.
+15. Test the result before declaring completion.
+
+The goal is a working frontend prototype that can be presented confidently at a university hackathon.
+
+**Start by inspecting the workspace, then implement the project.**
+
+**BUILD THE ACTUAL EDUSPHERE PRODUCT.**

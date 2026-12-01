@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <rect width="120" height="120" rx="60" fill="#F3E8FF"/>
+  <path d="M24 118C27 92 42 82 60 82C78 82 93 92 96 118" fill="#9333EA"/>
+  <circle cx="60" cy="52" r="21" fill="#F1C7A8"/>
+  <path d="M39 48C39 34 48 26 60 26C72 26 81 34 81 48C78 39 70 36 60 36C50 36 42 39 39 48Z" fill="#3B2846"/>
+  <text x="60" y="106" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" opacity="0.92">MA</text>
+</svg>

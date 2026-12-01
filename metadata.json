@@ -1,0 +1,6 @@
+{
+  "name": "EduSphere",
+  "description": "Where Knowledge Connects — Peer-to-peer SkillSwap, AI Tutor, and Personal Learning ecosystem for AKHU (Al-Khwarizmi University) students.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
